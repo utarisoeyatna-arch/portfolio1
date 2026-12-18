@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utari Tirta Soeyatna | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <a href="#home" class="logo">Utarisoeyatna</a>
+
+        <button class="burger" id="burger" aria-label="Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home">
+    <div class="container home-grid">
+
+        <div class="home-text reveal">
+            <p class="hello">Hello, I'm</p>
+
+            <h1>Utari Tirta Soeyatna</h1>
+
+            <p class="role">Software Developer</p>
+
+            <p class="desc">
+                Saya adalah pelajar aktif jurusan PPLG yang memiliki ketertarikan 
+                pada pengembangan web, desain antarmuka, dan teknologi. Dengan pengalaman 
+                berorganisasi di OSIS dan Paskibra, saya terbiasa bekerja sama, mengambil inisiatif, 
+                dan bertanggung jawab. Saya senang mengeksplorasi ide, mempelajari hal baru, serta mengubah
+                kreativitas menjadi karya digital yang bermanfaat.
+            </p>
+
+            <div class="btn-row">
+                <a href="#contact" class="btn btn-fill">Hubungi Saya</a>
+                <a href="#projects" class="btn btn-line">Lihat Project</a>
+            </div>
+        </div>
+
+        <div class="photo-wrap reveal">
+            <div class="photo">
+                <img
+                    src="image/utari.jpeg"
+                    alt="Foto formal Utari"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
+                >
+                <span class="initial">UT</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container about-grid">
+
+        <div class="about-photo reveal">
+            <img
+                src="image/uta.jpeg"
+                alt="Foto Utari"
+            >
+        </div>
+
+        <div class="about-content reveal">
+            <h2 class="section-title">About Me</h2>
+
+            <p>
+              Saya merupakan pelajar aktif jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) 
+              yang memiliki ketertarikan pada pengembangan web dan desain antarmuka. Saya senang 
+              mempelajari hal-hal baru, mengeksplorasi ide kreatif, serta mengembangkan kemampuan 
+              di bidang teknologi. Selain aktif dalam pembelajaran, saya juga memiliki pengalaman 
+              berorganisasi, seperti OSIS dan Paskibra, serta terlibat dalam berbagai kegiatan dan 
+              kepanitiaan sekolah. Pengalaman tersebut membantu saya mengembangkan kemampuan komunikasi, 
+              kerja sama tim, kepemimpinan, dan tanggung jawab. Melalui pengalaman dan minat yang saya miliki, 
+              saya terus berusaha mengembangkan diri serta menciptakan karya yang tidak hanya menarik secara visual, 
+              tetapi juga fungsional, mudah digunakan, dan memberikan pengalaman yang baik bagi pengguna.
+            </p>
+
+            <p>
+                Saya terus belajar dan mencoba hal-hal baru agar
+                kemampuan saya berkembang, baik dalam coding
+                maupun kerja tim.
+            </p>
+
+            <ul class="info-list">
+                <li>
+                    <span class="ic"><i class="fa-solid fa-graduation-cap"></i></span>
+                    SMKS 1 Wikrama Bogor
+                </li>
+
+                <li>
+                    <span class="ic"><i class="fa-solid fa-location-dot"></i></span>
+                    Kabupaten Bogor, Jawa Barat, indonesia
+                </li>
+
+                <li>
+                    <span class="ic"><i class="fa-solid fa-envelope"></i></span>
+                    utaritirtasoeyatna@email.com
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+    <div class="container">
+
+        <h2 class="section-title reveal">Certificates</h2>
+
+        <p class="section-sub reveal">
+            Sertifikat yang saya raih sebagai bukti pembelajaran
+            dan pencapaian.
+        </p>
+
+        <div class="cert-grid" id="certGrid"></div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="container">
+
+        <h2 class="section-title reveal">Projects</h2>
+
+        <p class="section-sub reveal">
+            Beberapa project yang pernah saya buat selama
+            belajar dan mengembangkan kemampuan.
+        </p>
+
+        <div class="proj-grid" id="projGrid"></div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div class="container">
+
+        <h2 class="section-title reveal">Skills</h2>
+
+        <p class="section-sub reveal">
+            Beberapa keahlian yang saya kuasai dan sedang saya kembangkan.
+        </p>
+
+        <div class="skill-grid">
+
+            <!-- HARD SKILL -->
+            <article class="skill-card reveal">
+
+                <h3>
+                    <span class="skill-heading-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </span>
+                    Hard Skill
+                </h3>
+
+                <div class="chips" id="hardSkills"></div>
+
+            </article>
+
+            <!-- SOFT SKILL -->
+            <article class="skill-card reveal">
+
+                <h3>
+                    <span class="skill-heading-icon">
+                        <i class="fa-solid fa-people-group"></i>
+                    </span>
+                    Soft Skill
+                </h3>
+
+                <div class="chips" id="softSkills"></div>
+
+            </article>
+
+        </div>
+
+
+        <!-- CONTACT -->
+        <div class="contact reveal" id="contact">
+
+            <h3>Contact &amp; Social Media</h3>
+
+            <div class="contact-bar">
+
+                <a class="contact-item" href="mailto:utaritirtasoeyatna@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    utaritirtasoeyatna@email.com
+                </a>
+
+                <a class="contact-item" href="https://instagram.com/soeyatnaaa" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram"></i>
+                    @soeyatnaaa
+                </a>
+
+                <a class="contact-item" href="https://wa.me/6289654832711" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    08-896-5483-2711
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © <span id="year"></span> Utari Tirta Soeyatna. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
